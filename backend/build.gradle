@@ -1,0 +1,13 @@
+plugins {
+    id 'base'
+}
+
+gradle.projectsEvaluated {
+    tasks.named('build') {
+        dependsOn subprojects.collect { project -> project.tasks.named('build') }
+    }
+
+    tasks.named('clean') {
+        dependsOn subprojects.collect { project -> project.tasks.named('clean') }
+    }
+}

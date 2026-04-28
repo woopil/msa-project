@@ -1,0 +1,6 @@
+rootProject.name = 'msa-backend'
+
+include 'api-gateway'
+include 'board-service'
+include 'eureka-server'
+include 'member-service'
